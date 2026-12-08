@@ -31,6 +31,32 @@ Currently Software QA Engineer | Business Analyst at **i-semicolon** (ERP & e-co
 
 ---
 
+## Experience Snapshot
+
+- **i-semicolon** — Software QA Engineer | Business Analyst (Jul 2024 – Present): QA coordination across ERP, POS, B2B/B2C e-commerce; requirements, acceptance criteria and business-logic validation; test plans and defect tracking in Azure DevOps / Jira.
+- **uTest** — Freelance Software Tester (Dec 2024 – Present): Silver Tester; 202 test cycles across 73 products; 77 issues reported.
+- **Manaqla** — Freelance Software Tester, stock-trading platform (Sep – Nov 2026).
+- **Code El Arab (Ajyal)** — Freelance Software Tester, educational platform (Oct 2024 – Sep 2025).
+- **Leemo** — Freelance Software Tester, digital lending & financing platform (2024): manual testing, API testing with Postman, performance testing with JMeter.
+- **Stock Squares** — Software Tester, trading-education platform (Feb – Jul 2025).
+- **Algoriza** — Software Testing Intern (Jul – Sep 2024).
+
+---
+
+## Education & Training
+
+- **Cairo University** — B.Sc. Agricultural Sciences, Food Science & Technology (2018 – 2022)
+- **DEPI (Digital Egypt Pioneers Initiative)** — Software Testing Track (2024 – 2025)
+- **ITI MaharaTech** — ISTQB CTFL preparation · Selenium & TestNG · Test Case Design · Bug Reporting · Python & Database Fundamentals
+- **Digilians** — Software Testing Training Programme (Apr – Jul 2025)
+- **Udacity** — Advanced User Experience Design Nanodegree (2022 – 2023)
+
+## Achievements
+
+- 3rd Place — Scientific Presentation Competition (2022), Team Lead
+
+---
+
 ## Featured QA Work
 
 | Project | What it shows |
