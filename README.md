@@ -1,84 +1,73 @@
-![Mostafa Waled Talaat — Software QA Engineer | Business Analyst](banner.png)
+# Mostafa Waled Talaat
 
-# Hi, I'm Mostafa Waled Talaat
+**Software QA Engineer — Enterprise Systems, ERP & E-Commerce Testing | Business Analyst**
 
-**Software QA Engineer | Business Analyst**
-ERP & E-Commerce Testing · FinTech Platforms · API & Performance Testing
+I specialize in validating business processes end to end: financial workflows, inventory and POS operations, and e-commerce platforms (including nopCommerce), where a defect is not just a UI issue but a business risk. Alongside testing, I work as a Business Analyst — gathering requirements, writing user stories and acceptance criteria, and validating business logic with stakeholders.
 
-Quality professional since 2021 — started in food-industry quality, moved into software QA in 2024.
-Currently Software QA Engineer | Business Analyst at **i-semicolon** (ERP & e-commerce platforms, including nopCommerce), freelance tester on **Mostaql** (5.0/5.0, 100% project completion) and **uTest** (Silver Tester — 202 test cycles, 77 issues reported).
+📍 6th of October City, Giza, Egypt · Open to opportunities in Egypt and Saudi Arabia
 
 ---
 
-## QA Toolbox
+## Professional Summary
 
-![Jira](https://img.shields.io/badge/-Jira-0052CC?logo=jira&logoColor=white)
-![Azure DevOps](https://img.shields.io/badge/-Azure_DevOps-0078D7?logo=azuredevops&logoColor=white)
-![Postman](https://img.shields.io/badge/-Postman-FF6C37?logo=postman&logoColor=white)
-![Selenium](https://img.shields.io/badge/-Selenium-43B02A?logo=selenium&logoColor=white)
-![TestNG](https://img.shields.io/badge/-TestNG-FF7F00?logo=testng&logoColor=white)
-![JMeter](https://img.shields.io/badge/-JMeter-D22128?logo=apachejmeter&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-ED8B00?logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?logo=mysql&logoColor=white)
-![Figma](https://img.shields.io/badge/-Figma-F24E1E?logo=figma&logoColor=white)
+- Software QA Engineer | Business Analyst at **i-semicolon** (Jul 2024 – Present), working across ERP, POS, and B2B/B2C e-commerce platforms.
+- Independently identified and documented **1,400+ QA findings and defect-tracking work items** across 11 enterprise project datasets (ERP, POS, e-commerce, public portal).
+- Historical QA records: **1,483 tracked work items** (defects and potential improvements), of which **1,110 reached Fixed / Closed / Resolved** and **1,194 include evidence attachments**. *(These are tracked work items, not verified unique defects.)*
+- Freelance tester on **uTest** (Silver Tester — 202 test cycles across 73 products, 77 issues reported) and **Mostaql** (5.0/5.0 rating, 100% project completion) — including a digital lending platform and a stock-trading platform.
 
-**Testing:** Manual · Functional · Regression · UAT · API · Performance · Localization · End-to-End · Exploratory · Cross-Browser/Device
-**Business Analysis:** Requirements Gathering · User Stories · Workflows · Acceptance Criteria · Process Analysis
-**Methods:** SDLC · STLC · Defect Life Cycle · Agile / Scrum · Test Planning · Test Case Design · Defect Management
+## Areas of Expertise
 
----
+**Enterprise ERP Testing**
+Financial operations and accounting workflows · customer outstanding balances · financial data reconciliation · sales and purchasing cycles · inventory management · POS systems · maintenance contracts · reporting and dashboards · role-based access control · cross-module data consistency
 
-## Experience Snapshot
+**E-Commerce Testing (nopCommerce)**
+B2B, B2C and multi-vendor platforms · product catalogs, attributes and pricing · cart and checkout · payment and shipping workflows · order management · theme and plugin testing · admin-to-storefront configuration · responsive testing · localization (RTL/LTR)
 
-- **i-semicolon** — Software QA Engineer | Business Analyst (Jul 2024 – Present): QA coordination across ERP, POS, B2B/B2C e-commerce; requirements, acceptance criteria and business-logic validation; test plans and defect tracking in Azure DevOps / Jira.
-- **uTest** — Freelance Software Tester (Dec 2024 – Present): Silver Tester; 202 test cycles across 73 products; 77 issues reported.
-- **Manaqla** — Freelance Software Tester, stock-trading platform (Sep – Nov 2026).
-- **Code El Arab (Ajyal)** — Freelance Software Tester, educational platform (Oct 2024 – Sep 2025).
-- **Leemo** — Freelance Software Tester, digital lending & financing platform (2024): manual testing, API testing with Postman, performance testing with JMeter.
-- **Stock Squares** — Software Tester, trading-education platform (Feb – Jul 2025).
-- **Algoriza** — Software Testing Intern (Jul – Sep 2024).
+**Testing Practice**
+Functional · manual · exploratory · end-to-end · negative · regression · configuration · UAT support · defect management · test documentation (Azure DevOps, Jira)
 
----
+**Business Analysis**
+Requirements analysis · business process analysis · gap identification · user stories · acceptance criteria · user journey validation · stakeholder communication
 
-## Education & Training
+**Tools — professional use:** Azure DevOps · Jira · Postman · JMeter · SQL · Figma
+**Tools — training & practice projects:** Selenium WebDriver · TestNG · Java · Python · Appium (training)
 
-- **Cairo University** — B.Sc. Agricultural Sciences, Food Science & Technology (2018 – 2022)
-- **DEPI (Digital Egypt Pioneers Initiative)** — Software Testing Track (2024 – 2025)
-- **ITI MaharaTech** — ISTQB CTFL preparation · Selenium & TestNG · Test Case Design · Bug Reporting · Python & Database Fundamentals
-- **Digilians** — Software Testing Training Programme (Apr – Jul 2025)
-- **Udacity** — Advanced User Experience Design Nanodegree (2022 – 2023)
+## Selected Case Studies (anonymized)
 
-## Achievements
+Real defect patterns I identified in enterprise systems (a dedicated case-studies repository is in preparation):
 
-- 3rd Place — Scientific Presentation Competition (2022), Team Lead
+- Financial discrepancies between ERP dashboards, customer balances, and sales reports.
+- Vendor payment amounts desynchronized across business modules.
+- Product pricing calculated from incorrect batch information.
+- Database constraint exceptions breaking maintenance workflows.
+- Tasks visible to users outside their assigned permissions.
+- Duplicate products created by bulk Excel imports; invalid import templates accepted without validation.
+- POS payment validation failing on the first transaction of a session.
+- Checkout fields staying mandatory despite admin configuration, and shipping controls blocking checkout completion.
+- Internal server details exposed through error pages.
 
----
+## Featured Repositories
 
-## Featured QA Work
-
-| Project | What it shows |
+| Repository | What it demonstrates |
 |---|---|
-| **manual-testing-portfolio** | Test plans, test cases and real-style bug reports (severity/priority, repro steps, evidence) |
-| **api-testing-postman** | Postman collections with assertions and Newman run reports |
-| **selenium-testng-framework** | Selenium WebDriver + TestNG automation framework (Page Object Model) |
-| **jmeter-performance-tests** | JMeter test plans, load scenarios and results analysis |
+| `Swag_labs_testing02` | Selenium WebDriver automation for the Swag Labs demo e-commerce site — login, inventory, cart and checkout flows (Page Object Model, data-driven with TestNG and Apache POI) |
+| `Cartiloauto` | Selenium WebDriver + TestNG automation (Page Object Model) — login and hover flows |
 
-Domains tested: ERP systems · E-commerce (nopCommerce) · FinTech (loan requests — Leemo · stock trading — Manaqla) · Educational platforms (Ajyal) · Banking websites
+**Portfolio under construction:** a structured QA portfolio is being built from my enterprise testing experience (fully anonymized) — `software-qa-portfolio`, `erp-testing-framework`, `ecommerce-testing-framework`, `qa-defect-case-studies`, `api-testing-portfolio`, `sql-data-validation`, `business-analysis-portfolio`, and `qa-management-system`.
 
----
+## Current Professional Development
 
-## GitHub Stats
+- ISTQB CTFL — preparation completed through ITI MaharaTech training (certification exam planned).
+- DEPI (Digital Egypt Pioneers Initiative) — Software Testing Track, 2024–2025.
+- Building the public portfolio above from real enterprise testing experience, fully anonymized.
 
-![Mostafa's GitHub stats](https://github-readme-stats.vercel.app/api?username=mostafazatona&show_icons=true&theme=default)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mostafazatona&layout=compact)
+## Education
 
----
+- **Cairo University** — B.Sc. Agricultural Sciences, Food Science & Technology (2018–2022). Quality professional since 2021; moved from food-industry quality into software QA in 2024.
+- **Udacity** — Advanced User Experience Design Nanodegree (2022–2023).
 
-## Connect
+## Contact
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mostafa-waled-talaat)
-[![Mostaql](https://img.shields.io/badge/-Mostaql-2386C8?logoColor=white)](https://mostaql.com/u/mostafa_waled20)
-📧 mostafawaled236@gmail.com
+- LinkedIn: https://www.linkedin.com/in/mostafa-waled-talaat
+- Mostaql: https://mostaql.com/u/mostafa_waled20
+- Email: mostafawaled236@gmail.com
